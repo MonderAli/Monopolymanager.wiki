@@ -1,1 +1,1 @@
-Welcome to the Monopolymanager wiki!
+See Main page for information 
